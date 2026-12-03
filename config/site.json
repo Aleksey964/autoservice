@@ -1,0 +1,31 @@
+{
+  "brand": "АВТОСЕРВИС",
+  "eyebrow": "СТУДИЯ АВТОДЕТЕЙЛИНГА",
+  "tagline": "Уход, который\nвидно с первого взгляда.",
+  "description": "Деликатная очистка, восстановление блеска и защита поверхностей. Подберём уход под состояние автомобиля и ваш сценарий использования.",
+  "city": "Ваш город",
+  "address": "Укажите адрес студии",
+  "phone": "+7 (900) 000-00-00",
+  "phoneLink": "+79000000000",
+  "messenger": "https://t.me/your_studio",
+  "instagram": "",
+  "hours": "Ежедневно · 09:00–21:00",
+  "timezone": "Europe/Moscow",
+  "currency": "₽",
+  "heroImage": "https://images.unsplash.com/photo-1601363737888-7c7b1d5e5a3b?auto=format&fit=crop&w=1800&q=88",
+  "gallery": [
+    {"id":"g1","src":"https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1000&q=85","alt":"Детейлинг кузова автомобиля","caption":"Чистота в каждой детали"},
+    {"id":"g2","src":"https://images.unsplash.com/photo-1613214150384-2f1e6f4f3f5b?auto=format&fit=crop&w=1000&q=85","alt":"Уход за салоном автомобиля","caption":"Бережный уход за салоном"},
+    {"id":"g3","src":"https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1000&q=85","alt":"Автомобиль после ухода","caption":"Глубокий блеск и защита"}
+  ],
+  "services": [
+    {"id":"wash","name":"Детейлинг-мойка","category":"ЭКСТЕРЬЕР","duration":90,"price":3500,"description":"Многоэтапная ручная мойка кузова, очистка дисков и бережная сушка.","featured":true},
+    {"id":"interior","name":"Детейлинг салона","category":"ИНТЕРЬЕР","duration":180,"price":8500,"description":"Глубокая очистка материалов салона с подбором безопасных составов.","featured":true},
+    {"id":"polish","name":"Полировка кузова","category":"ВОССТАНОВЛЕНИЕ","duration":480,"price":25000,"description":"Подготовка ЛКП и полировка для выразительного блеска. Итоговая стоимость после осмотра.","featured":true},
+    {"id":"protect","name":"Защитное покрытие","category":"ЗАЩИТА","duration":360,"price":18000,"description":"Нанесение защитного состава на подготовленную поверхность.","featured":false},
+    {"id":"glass","name":"Очистка и защита стёкол","category":"ДЕТАЛИ","duration":120,"price":5000,"description":"Очистка стеклянных поверхностей и нанесение гидрофобного состава.","featured":false}
+  ],
+  "schedule": {"days": [1,2,3,4,5,6], "start": "09:00", "end": "19:00", "slotStep": 30, "capacity": 1},
+  "admin": {"username": "owner", "passwordHash": "", "passwordNote": "При первом запуске задайте ADMIN_PASSWORD в переменных окружения. Не используйте демонстрационный пароль в публикации."},
+  "demo": true
+}

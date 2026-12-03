@@ -1,0 +1,9 @@
+{
+  "name": "autoservice-detailing-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Configurable auto detailing studio website with server-side booking and owner admin",
+  "type": "module",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js", "check": "node --check server.js" },
+  "engines": {"node": ">=20"}
+}
